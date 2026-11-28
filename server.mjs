@@ -43,7 +43,7 @@ app.get('/recettes/:category/:recipeName', (req, res) => {
         fileContent = fileContent.replaceAll('👥','<img src="../../img/people.png" width="20">')
         fileContent = fileContent.replaceAll(/📏(.*)/g,'<span class="tab">$1</span>')
         fileContent = fileContent.replaceAll('📏','-')
-        res.send(templatePage(recipeName,`<h1>${recipeName}</h1>` + convert(fileContent),'../..'))
+        res.send(templatePage(recipeName,`<h1><a href="../.."><img src="../../img/left.png" width="20"></a> ${recipeName}</h1>` + convert(fileContent),'../..'))
     }
     catch(err){
         console.error(err)
