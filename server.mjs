@@ -103,6 +103,7 @@ function templatePage(title,content,pathToRoot){
         <title>${title}</title>
         <link rel="stylesheet" href="${pathToRoot}/style.css">
         <link rel="icon" type="image/x-icon" href="${pathToRoot}/img/favicon.png">
+        <link rel="apple-touch-icon" href="${pathToRoot}/img/favicon.png">
     </head>
     <body>
         <main>
