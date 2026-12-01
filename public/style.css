@@ -1,21 +1,28 @@
 @font-face {
-    font-family: "Montserra";
+    font-family: "Montserrat";
     src: url("fonts/Montserrat-Regular.ttf") format("truetype");
+    font-display: swap;
+}
+
+html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
 }
 
 body {
-    font-family: Montserra;
+    font-family: "Montserrat", Arial, Helvetica, sans-serif;
 }
 
-blockquote{
-    background-color: hsl(0, 0%, 80%);
-    margin-inline-start: 0em;
-    margin-inline-end: 0em;
+blockquote {
+    background-color: #ccc;
+    margin-left: 0;
+    margin-right: 0;
+    padding: 0.5em 0.75em;
 }
 
-.tab{
-    float:right;
-    border-left: 2px solid black;
+.tab {
+    float: right;
+    border-left: 2px solid #000;
     width: 80px;
     text-align: right;
 }
@@ -23,9 +30,11 @@ blockquote{
 hr {
     margin-top: 10px;
     border: none;
-    border-top: 1px dotted lightgray;
+    border-top: 1px dotted #888;
 }
 
 img {
     vertical-align: middle;
+    max-width: 100%;
+    height: auto;
 }
