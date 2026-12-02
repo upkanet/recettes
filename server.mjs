@@ -18,6 +18,8 @@ app.get('/', (req, res) => {
             menu[folderFile[0]] = menu[folderFile[0]] ? menu[folderFile[0]] : []
             menu[folderFile[0]].push(folderFile[1].split('.md')[0])
         })
+	//Sort
+	menu = Object.keys(menu).sort().reduce((obj,key)=>{obj[key]=menu[key]; return obj},{})
         let html = ''
         Object.keys(menu).forEach(folder=>{
             html += `<h1>${capitalizeFirstLetter(folder)}</h1>`
@@ -43,7 +45,7 @@ app.get('/recettes/:category/:recipeName', (req, res) => {
         fileContent = fileContent.replaceAll('👥','<img src="../../img/people.png" width="20">')
         fileContent = fileContent.replaceAll(/📏(.*)/g,'<span class="tab">$1</span>')
         fileContent = fileContent.replaceAll('📏','-')
-        res.send(templatePage(recipeName,`<h1><a href="../.."><img src="../../img/left.png" width="20"></a> ${recipeName}</h1>` + convert(fileContent),'../..'))
+        res.send(templatePage(recipeName,`<h1><a href="../.."><img src="../../img/left.png" width="40"></a> ${recipeName}</h1>` + convert(fileContent),'../..'))
     }
     catch(err){
         console.error(err)
