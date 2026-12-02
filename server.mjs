@@ -23,9 +23,11 @@ app.get('/', (req, res) => {
         let html = ''
         Object.keys(menu).forEach(folder=>{
             html += `<h1>${capitalizeFirstLetter(folder)}</h1>`
+	    html += `<div class="liste">`
             menu[folder].forEach(file=>{
-                html += `<a href="recettes/${folder}/${file}">${file}</a><br>`
+                html += `<a href="recettes/${folder}/${file}">${file}</a>`
             })
+	    html += `</div>`
         })
         res.send(templatePage('Recettes',html,''))
     })
