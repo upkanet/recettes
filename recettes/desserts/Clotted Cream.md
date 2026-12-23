@@ -2,7 +2,7 @@
 ***
 🔧 Verser la crème dans un plat large
 🔧 Préchauffer le four à basse température 📏 80°C
-🔧 Laisser cuir 📏 12H
+🔧 Laisser cuir, chaleur statique 📏 12H
 ***
 
 

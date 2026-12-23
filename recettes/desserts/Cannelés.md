@@ -33,7 +33,7 @@
 🔧 Filmer et réserver toute la nuit
 ***
 🔧 Bien mélanger
-🔧 Préchauffer 📏 230 °C
+🔧 Préchauffer, chaleur tournante 📏 230 °C
 🔧 Graisser les moules à la bombe
 🔧 Au Kwik, couler la préparation dans les moules à 5 mm du bord
 🔧 Cuire au four 📏 15 min
