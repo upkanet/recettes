@@ -1,7 +1,7 @@
 La veille
 ⚖ Foie Gras de Canard 📏 500g
 ⚖ Poivre et Sel 📏 5g
-⚖ Cognac 📏 1/2 verre
+⚖ Cognac 📏 1 dL
 ***
 🔧 Sortir de frigo 📏 1h
 🔧 Déveiner grossièrement
